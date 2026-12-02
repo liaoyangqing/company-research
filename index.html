@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f6f0">
+  <meta name="description" content="用可达鸭与史诗级韭菜的研究方法，核对安井食品的增长、现金流，以及 A 股和 H 股各自要求的盈利。">
+  <title>安井食品｜增长的成色与股东的买价</title>
+  <style>
+    :root{color-scheme:light;--paper:#f8f6f0;--ink:#182a29;--muted:#52615d;--line:#d2d7cc;--teal:#096a63;--rust:#994525;--light:#e5eee8;--serif:"STIX Two Text","Noto Serif SC","Source Han Serif SC","Songti SC","SimSun",serif;--sans:"Inter","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:32px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.85 var(--sans);font-variant-numeric:tabular-nums}a{color:var(--teal);text-underline-offset:4px}a:hover{color:var(--rust)}a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #cc7439;outline-offset:4px}p{margin:.65rem 0 1rem}h1,h2,h3,figure{margin:0}.wrap{width:min(1110px,calc(100% - 72px));margin:auto}.top{border-bottom:1px solid var(--line)}.mast{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{color:var(--ink);text-decoration:none;font-weight:750;letter-spacing:.08em}.brand::before{content:"";display:inline-block;width:12px;height:12px;margin-right:10px;background:var(--teal);border-radius:2px}.nav{display:flex;gap:23px}.nav a{font-size:.84rem;text-decoration:none;color:var(--muted)}.hero{display:grid;grid-template-columns:1.12fr .88fr;gap:6%;align-items:center;padding:62px 0 42px}.meta,.by,.chart-caption,.small,.sources{font-size:.84rem;color:var(--muted)}.meta{letter-spacing:.045em}.hero h1{font:700 clamp(3.35rem,6.2vw,5.55rem)/1.15 var(--serif);letter-spacing:-.045em;margin:12px 0}.sub{font:600 clamp(1.2rem,2.6vw,1.8rem)/1.55 var(--serif);margin:0 0 13px}.lead{max-width:580px;color:#394a47;font-size:1.02rem}.chart{padding:24px 28px 22px;border:1px solid #bacdc0;background:#eaf1e9;border-radius:14px}.chart figcaption{font-weight:700;font-size:.98rem}.chart .chart-caption{margin:0 0 18px}.barlabel{display:flex;justify-content:space-between;align-items:baseline;margin-top:11px}.barlabel strong{font:700 1.75rem/1 var(--serif)}.track{height:9px;background:#d2ded3;border-radius:3px;margin:8px 0 12px;overflow:hidden}.track i{display:block;height:100%;border-radius:3px;background:var(--teal)}.track.h i{background:var(--rust)}.chart .small{line-height:1.6;margin:14px 0 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);padding:18px 0}.stat{padding:0 24px;border-right:1px solid var(--line)}.stat:first-child{padding-left:0}.stat:last-child{border:0}.stat span,.stat small{display:block;color:var(--muted);font-size:.83rem}.stat b{font:700 clamp(1.6rem,3.2vw,2.45rem)/1.4 var(--serif)}.section{display:grid;grid-template-columns:190px minmax(0,1fr);gap:5%;padding:47px 0;border-bottom:1px solid var(--line)}.rail{align-self:start}.rail strong{display:block;color:var(--teal);font-size:1.05rem}.rail .by{display:block;margin-top:4px}.rail.warm strong{color:var(--rust)}h2{font:700 clamp(1.55rem,3vw,2.15rem)/1.45 var(--serif);letter-spacing:-.025em;margin:0 0 14px}h3{font-size:1.05rem;line-height:1.55;margin:25px 0 7px}.historical{border-left:3px solid #84a998;padding:2px 0 2px 16px;color:#465650;font-size:.92rem}.warmline{border-color:#c49377}.cite{white-space:nowrap;font-size:.77rem;margin-left:.35em;color:var(--teal);text-decoration:none;border-bottom:1px solid #b9cfc2}.scroll{max-width:100%;overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.9rem;line-height:1.55;margin:9px 0}th,td{padding:10px 8px;text-align:right;border-bottom:1px solid var(--line)}th{font-size:.82rem;color:var(--muted);font-weight:550}th:first-child,td:first-child{text-align:left;padding-left:0}th:last-child,td:last-child{padding-right:0}.positive{color:var(--teal);font-weight:650}.negative{color:var(--rust)}.note{padding:13px 16px;background:var(--light);border-radius:8px}.note strong{color:var(--teal)}.small{line-height:1.65}.sim{padding:18px 21px;background:#f1eee5;border:1px solid #d9d1c0;border-radius:10px}.sim h3{margin-top:0}.controls{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin:12px 0 7px}.controls label{display:flex;align-items:center;gap:8px;font-size:.86rem;font-weight:600}.controls select{font:inherit;color:var(--ink);border:1px solid #a8afa0;background:#fffdf8;border-radius:5px;padding:4px 6px}.sim .small{margin:8px 0 0}.watch{margin:0;padding-left:1.3em}.watch li{padding:5px 0 10px}.sources{display:grid;grid-template-columns:1fr 1fr;gap:7px 24px;margin:0;padding-left:1.4em}.sources li{padding-left:3px}.sources a{color:#354f47}.foot{padding:24px 0 36px;font-size:.8rem;color:var(--muted)}.skip{position:absolute;left:-10000px}.skip:focus{left:16px;top:10px;background:white;padding:6px;z-index:2}
+    @media(max-width:780px){.wrap{width:calc(100% - 40px)}.hero{gap:24px;padding:35px 0 26px}.chart{padding:16px}.section{grid-template-columns:135px minmax(0,1fr);gap:20px}.nav{gap:13px}}
+    @media(max-width:620px){.wrap{width:calc(100% - 32px)}.mast{align-items:flex-start;flex-direction:column;gap:5px;padding:11px 0}.nav{width:100%;gap:18px;flex-wrap:wrap}.hero,.section{display:block}.hero{padding:26px 0 21px}.hero h1{font-size:3.1rem}.chart{margin-top:19px}.chart .track{height:7px}.stats{gap:8px;padding:12px 0}.stat{padding:0 6px}.stat b{font-size:1.4rem}.stat span,.stat small{font-size:.71rem}.section{padding:30px 0}.rail{margin-bottom:10px}.rail strong,.rail .by{display:inline}.rail .by{margin-left:9px}.sources{grid-template-columns:1fr}.sim{padding:13px}.controls{gap:10px}.controls label{font-size:.82rem}th,td{padding:8px 4px}.scroll table{min-width:290px}h3{margin-top:20px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{body{background:white;font-size:10pt}.wrap{width:100%}.top,.nav,.skip{display:none}.section{display:block;padding:18px 0}.rail{margin-bottom:5px}.hero{padding:12px 0;grid-template-columns:1fr 1fr}.hero h1{font-size:32pt}.controls{display:none}.sim,table,figure{break-inside:avoid}.sources{font-size:8pt}}
+  </style>
+</head>
+<body id="top">
+<a class="skip" href="#main">跳到正文</a>
+<header class="top"><div class="wrap mast"><a class="brand" href="#top">公司研究笔记</a><nav class="nav" aria-label="文章导航"><a href="#business">可达鸭视角</a><a href="#price">史诗级韭菜视角</a><a href="#next">下期看什么</a><a href="#sources">来源</a></nav></div></header>
+<main id="main" class="wrap">
+  <div class="hero">
+    <div><div class="meta">603345.SH　/　02648.HK　 ·　2026 年 12 月 2 日</div><h1>安井食品</h1><p class="sub">增长的成色，与股东的买价</p><p class="lead">今年前三季度，多出来的主营收入约三分之二来自鱼丸、肉丸等速冻调制食品。生意改善已有迹可循，而买同一份盈利，A 股和 H 股给出了相差约三分之一的价格。</p></div>
+    <figure class="chart"><figcaption>买一元近四季盈利，要付多少钱？</figcaption><p class="chart-caption">12 月 2 日收盘价 ÷ 近四季归母盈利折合每股</p><div class="barlabel"><span>A 股</span><strong>19.1 倍</strong></div><div class="track"><i style="width:95.4%"></i></div><div class="barlabel"><span>H 股</span><strong>12.5 倍</strong></div><div class="track h"><i style="width:62.4%"></i></div><p class="small">A 股 89.13 元，H 股 68.15 港元，折合人民币 58.32 元。按享有分红的股份数估算每股盈利约 4.67 元。<a class="cite" href="#src-prices">行情与口径</a></p></figure>
+  </div>
+  <div class="stats" aria-label="2026年前三季度财务数据">
+    <div class="stat"><span>营业收入</span><b>134.61 亿</b><small>同比 +18.38%</small></div><div class="stat"><span>归母净利润</span><b>11.42 亿</b><small>同比 +20.27%</small></div><div class="stat"><span>经营现金净流入</span><b>17.46 亿</b><small>同比 +63.20%</small></div>
+  </div>
+  <p class="small">财务数字为人民币。三季报截至 2026 年 9 月 30 日，未经审计。下文用两位 UP 已公开的方法作独立推演，历史发言另标日期。<a class="cite" href="#src-q3">三季报</a></p>
+
+  <section id="business" class="section"><aside class="rail"><strong>可达鸭视角</strong><span class="by">从生意读财报</span></aside><div>
+    <h2>谁在多买，钱收回来了吗？</h2>
+    <p class="historical">2026 年 9 月初，可达鸭认可规模和渠道，把安井的护城河评为中等。他设想人均速冻消费和龙头份额都能提高，长期盈利空间可能达到当时的六倍。这是两个假设叠加出的上限，他当时表示自己没有买入。<a class="cite" href="https://www.bilibili.com/video/BV18Bte6pEdU/?t=629">消费量与份额</a><a class="cite" href="https://www.bilibili.com/video/BV18Bte6pEdU/?t=1711">竞争优势</a><a class="cite" href="https://www.bilibili.com/video/BV1Rutv6cEHX/?t=1042">当时的持仓说明</a></p>
+    <h3>增长主力是原有产品，经销商仍是最大的付款渠道</h3>
+    <p>餐饮门店和家庭吃掉冻品，安井主要向经销商确认销售。前三季度经销收入 104.48 亿元，同比增长 16.05%，贡献全部主营收入增量的约 69%。新零售及电商增速更快，达 46.13%，贡献增量约 19%。要判断增长质量，既要看安井给经销商发了多少货，也要看老客户是否补第二单。<a class="cite" href="#src-segments">经营数据公告</a></p>
+    <div class="scroll"><table aria-label="按产品拆解主营收入增量"><thead><tr><th scope="col">产品</th><th scope="col">前三季收入</th><th scope="col">同比增量</th><th scope="col">同比</th></tr></thead><tbody>
+      <tr><td>速冻调制食品</td><td>70.24 亿</td><td class="positive">+13.58 亿</td><td>+24.0%</td></tr><tr><td>速冻菜肴</td><td>42.29 亿</td><td>+5.85 亿</td><td>+16.1%</td></tr><tr><td>速冻面米</td><td>16.68 亿</td><td class="negative">−0.58 亿</td><td>−3.3%</td></tr><tr><td>烘焙食品</td><td>1.46 亿</td><td>+1.14 亿</td><td>+355.3%</td></tr><tr><td>其他</td><td>3.80 亿</td><td>+0.88 亿</td><td>+30.3%</td></tr>
+    </tbody></table></div>
+    <p class="small">产品和渠道是同一批收入的两种拆法。主营收入合计 134.46 亿元，较上年同期多 20.88 亿元。烘焙受鼎味泰自 2025 年 7 月纳入合并范围影响。单位四舍五入。<a class="cite" href="#src-segments">产品与渠道原表</a></p>
+    <h3>先检验“压货”能解释多少</h3>
+    <p>对照两个 9 月末，安井的应收账款从 8.16 亿降到 7.36 亿元，厂家存货从 35.06 亿升到 36.43 亿元，增幅约 3.9%。前三季销售收现从 128.70 亿升到 152.71 亿元，涨幅与收入相近。与此同时，合同负债从 5.60 亿升至 8.20 亿元，客户预付也贡献了现金。现有数据不支持“收入主要靠放宽赊账做大”的解释；经销商已付款仍可能在囤货，渠道库存和终端销量要另找证据。<a class="cite" href="#src-q3">本期三季报</a><a class="cite" href="#src-old">上年同期</a></p>
+    <h3>规模有没有变成多赚的钱？</h3>
+    <p>2025 年调制食品毛利率 28.35%，菜肴为 9.49%。按当年结构，每多卖一元，两者留下的毛利差近两角。2026 年前三季度集团毛利率由 20.34% 升至 20.51%，销售费用占收入由 5.90% 降至 5.32%，符合渠道摊薄费用的解释。同期千味央厨收入增 16.07%，归母利润却降 5.55%。两家渠道结构不同，这个参照说明同行也在增长，安井的利润改善更值得单独追踪。<a class="cite" href="#src-year">安井年报</a><a class="cite" href="#src-q3">三季报</a><a class="cite" href="#src-peer">千味央厨季报</a></p>
+    <p class="note"><strong>我的判断</strong>　主业增量和现金回收已有证据，扩产回报仍待验证。2025 年设计产能由 113.71 万吨增至 129.07 万吨，利用率从约 97.2% 降至 90.37%。如果“六倍”要在十年内兑现，盈利须年均增约 19.6%；拉长到十五年也要约 12.7%。接下来要见到老渠道持续补货、新工厂利用率回升，并且利润增长能落到每股。前三季归母利润增 20.27%，基本每股收益仅增 9.21%，上年 H 股发行改变了加权股数。<a class="cite" href="#src-year">产能与股本</a><a class="cite" href="#src-q3">每股收益</a></p>
+  </div></section>
+
+  <section id="price" class="section"><aside class="rail warm"><strong>史诗级韭菜视角</strong><span class="by">从买价倒推回报</span></aside><div>
+    <h2>如果不再高速增长，买价靠什么支撑？</h2>
+    <p class="historical warmline">2025 年 10 月，他小仓买入 H 股，理由包括分红和小流通盘可能放大反弹。2026 年 2 月，他复盘发现所看区间 A 股约涨 31%、H 股约涨 33%，撤回了 H 股会明显更有弹性的判断。8 月中报后，他把约 60 港元视为当时可以接受的价格，并把二季度放缓归因于一季度发货偏多。这是他当时的假设。<a class="cite" href="https://www.bilibili.com/video/BV1Ei4Bz4EaY/?t=308">历史买入</a><a class="cite" href="https://www.bilibili.com/video/BV186F6z7E2W/?t=438">弹性复盘</a><a class="cite" href="https://www.bilibili.com/video/BV1XmhK6pE31/?t=229">发货判断</a><a class="cite" href="https://www.bilibili.com/video/BV1XmhK6pE31/?t=619">当时报价</a></p>
+    <h3>生意产生的现金，和股东实际拿到的股息</h3>
+    <p>把全年经营现金减去购建固定资产、无形资产等的全部现金支出，2024 年余 12.03 亿、2025 年余 14.43 亿，至 2026 年 9 月的近四季余 20.67 亿元。这是集团现金结余的粗算，仍要考虑租赁、付息、少数股东和收款时点。用最近两个普通股息 1.44 元和 1.733 元计算，每股税前合计 3.173 元，按享有分红的股份计约 10.54 亿元。该规模在上述现金结余之内；新厂投入或回款反转都会挤压余量。<a class="cite" href="#src-year">年报现金流</a><a class="cite" href="#src-q3">季报现金流</a><a class="cite" href="#src-div">分红公告</a></p>
+    <p>9 月末账上货币资金与交易性金融资产合计约 81.99 亿元，短期借款约 4.95 亿元。冷链、旺季备货和在建工厂也要用钱，可分配的多余现金尚难精确拆出。下面按全部股价算倍数，未额外扣减这笔现金。回购专户的 116.09 万股拟用于员工持股或激励，测算里也没有把它加成股东的现金回报。<a class="cite" href="#src-q3">资产负债表</a><a class="cite" href="#src-shares">股本与回购用途</a></p>
+    <div class="sim" id="scenario"><h3>自己换一个买价假设</h3><p class="small">选择你愿为零增长生意付的市盈率，再试一次股息下调。表内的利润增速指三年后要支撑今天价格所需的增速，尚未计入投资者要求的持有回报。</p>
+      <div class="controls"><label for="multiple">零增长市盈率 <select id="multiple"><option value="10">10 倍</option><option value="12" selected>12 倍</option><option value="15">15 倍</option><option value="18">18 倍</option></select></label><label for="cut">每股股息 <select id="cut"><option value="0" selected>维持</option><option value="0.1">降 10%</option><option value="0.2">降 20%</option><option value="0.3">降 30%</option></select></label></div>
+      <div class="scroll" aria-live="polite"><table aria-label="A股H股估值试算"><thead><tr><th scope="col">同一份盈利</th><th scope="col">A 股</th><th scope="col">H 股</th></tr></thead><tbody><tr><td>税前现金股息率</td><td id="ya">3.56%</td><td id="yh">5.44%</td></tr><tr><td>所需年归母利润</td><td id="na">24.67 亿</td><td id="nh">16.14 亿</td></tr><tr><td>三年所需年均增速</td><td id="ga">16.7%</td><td id="gh">1.3%</td></tr></tbody></table></div>
+      <p class="small">近四季归母利润 15.52 亿元。所需利润按各类股票的人民币单价 × 3.3213 亿股 ÷ 所选倍数独立计算。负增速表示该假设允许盈利下降。股息变动只影响股息率。<a class="cite" href="#src-prices">估算口径</a></p>
+    </div>
+    <p class="note"><strong>我的判断</strong>　按 12 倍零增长估值，H 股价格要求的利润接近现有水平，A 股则需要年利润再增约 9.15 亿元。若净利率假设为 8.5%，后者约需 290 亿元年营收，近四季实际为 182.83 亿。若每股股息少两成，A、H 税前股息率分别降至 2.85%、4.35%。H 股有较厚的等待回报，但盈利下降、股息税和汇率都能吃掉一部分。两地折价即使长期存在，判断也应能成立。</p>
+  </div></section>
+
+  <section id="next" class="section"><aside class="rail"><strong>后续核对</strong><span class="by">下一份年报</span></aside><div><h2>哪些数字会让我改判？</h2><ul class="watch">
+    <li><strong>终端与渠道。</strong> 看调制食品销量、经销商重复订货与终端动销。若发货继续双位数增长而终端卖得慢、应收和渠道库存同时堆高，就下调对主业增长质量的评价。若未披露终端数据，保留疑问。</li>
+    <li><strong>新增产能。</strong> 对照利用率、吨售价、分产品毛利和折旧。若新厂利用率回升、调制食品毛利稳住，规模优势更可信；若收入靠薄利菜肴扩张而利润率和每股收益走弱，要降低愿付的增长溢价。</li>
+    <li><strong>普通股息。</strong> 用全年现金流扣实际资本开支，再核对母公司可用现金及普通派息。若连续靠动用积蓄维持分红，改用较低的每股股息重算买价。</li>
+  </ul></div></section>
+  <section id="sources" class="section"><aside class="rail"><strong>资料与口径</strong></aside><div><h2>原始资料</h2><ol class="sources">
+    <li id="src-q3"><a href="https://static.cninfo.com.cn/finalpage/2026-10-29/1225634869.PDF">安井食品 2026 年第三季度报告</a></li>
+    <li id="src-segments"><a href="https://static.cninfo.com.cn/finalpage/2026-10-29/1225634825.PDF">安井食品前三季度经营数据公告</a></li>
+    <li id="src-year"><a href="https://static.cninfo.com.cn/finalpage/2026-03-31/1225065155.PDF">安井食品 2025 年年度报告</a></li>
+    <li id="src-old"><a href="https://static.cninfo.com.cn/finalpage/2025-10-29/1224752056.PDF">安井食品 2025 年第三季度报告</a></li>
+    <li id="src-div">权益分派实施公告 · <a href="https://static.cninfo.com.cn/finalpage/2026-06-16/1225371096.PDF">2025 年末期</a> / <a href="https://static.cninfo.com.cn/finalpage/2026-09-16/1225565438.PDF">2026 年中期</a></li>
+    <li id="src-shares"><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1105/2026110501690_c.pdf">港交所股本月报</a> / <a href="https://static.cninfo.com.cn/finalpage/2026-06-16/1225371092.PDF">回购股份用途</a></li>
+    <li id="src-peer"><a href="https://notice.10jqka.com.cn/api/pdf/1ec353b9d6695266.pdf">千味央厨 2026 年第三季度报告</a></li>
+    <li id="src-prices">12 月 2 日收盘 · <a href="https://cn.investing.com/equities/fujian-anjoy-foods-co-ltd-historical-data">A 股</a> / <a href="https://cn.investing.com/equities/anjoy-foods-historical-data">H 股</a> / <a href="https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do">外汇局中间价</a></li>
+  </ol><p class="small">1 港元折人民币 0.85575 元。近四季按 2025 全年加 2026 前三季、减 2025 前三季。估算每股盈利使用 333,288,932 股总股本扣除 1,160,900 股回购专户股份，和财报按加权平均股数披露的基本每股收益口径有别。股息统一按宣派人民币金额比较，实际到手金额随税费及换汇而变。</p></div></section>
+</main><footer class="wrap foot">安井食品集团股份有限公司　·　研究记录更新于 2026 年 12 月 2 日</footer>
+<script>
+  const report = {shares:332128032, profit:1359237139.62+1141627703.29-949217103.80, dividend:1.44+1.733, prices:{a:89.13,h:68.15*0.85575}};
+  const multiple = document.getElementById('multiple');
+  const cut = document.getElementById('cut');
+  function updateScenarios(){
+    for(const [market,price] of Object.entries(report.prices)){
+      const needed = price * report.shares / Number(multiple.value);
+      const cashYield = report.dividend * (1-Number(cut.value)) / price;
+      const growth = Math.cbrt(needed/report.profit)-1;
+      document.getElementById('y'+market).textContent = (cashYield*100).toFixed(2)+'%';
+      document.getElementById('n'+market).textContent = (needed/1e8).toFixed(2)+' 亿';
+      document.getElementById('g'+market).textContent = (growth*100).toFixed(1)+'%';
+    }
+  }
+  multiple.addEventListener('change',updateScenarios);
+  cut.addEventListener('change',updateScenarios);
+  updateScenarios();
+</script>
+</body></html>
