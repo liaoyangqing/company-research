@@ -12,6 +12,7 @@
     @media(max-width:780px){.wrap{width:calc(100% - 40px)}.hero{gap:24px;padding:35px 0 26px}.chart{padding:16px}.section{grid-template-columns:135px minmax(0,1fr);gap:20px}.nav{gap:13px}}
     @media(max-width:620px){.wrap{width:calc(100% - 32px)}.mast{align-items:flex-start;flex-direction:column;gap:5px;padding:11px 0}.nav{width:100%;gap:18px;flex-wrap:wrap}.hero,.section{display:block}.hero{padding:26px 0 21px}.hero h1{font-size:3.1rem}.chart{margin-top:19px}.chart .track{height:7px}.stats{gap:8px;padding:12px 0}.stat{padding:0 6px}.stat b{font-size:1.4rem}.stat span,.stat small{font-size:.71rem}.section{padding:30px 0}.rail{margin-bottom:10px}.rail strong,.rail .by{display:inline}.rail .by{margin-left:9px}.sources{grid-template-columns:1fr}.sim{padding:13px}.controls{gap:10px}.controls label{font-size:.82rem}th,td{padding:8px 4px}.scroll table{min-width:290px}h3{margin-top:20px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{body{background:white;font-size:10pt}.wrap{width:100%}.top,.nav,.skip{display:none}.section{display:block;padding:18px 0}.rail{margin-bottom:5px}.hero{padding:12px 0;grid-template-columns:1fr 1fr}.hero h1{font-size:32pt}.controls{display:none}.sim,table,figure{break-inside:avoid}.sources{font-size:8pt}}
+    .chapter-links{display:flex;flex-wrap:wrap;gap:5px 18px;padding:12px 0;margin:8px 0 18px;border-block:1px solid var(--line);font-size:.85rem}.chapter-links a{text-decoration:none;border-bottom:1px solid #b9cfc2}.history-table{min-width:570px}.compare-table{min-width:458px}.scroll:focus-visible{outline:2px solid var(--teal);outline-offset:2px}h3[id]{scroll-margin-top:16px} @media(max-width:620px){.scroll .history-table{min-width:570px}.scroll .compare-table{min-width:458px}}
   </style>
 </head>
 <body id="top">
@@ -19,7 +20,7 @@
 <header class="top"><div class="wrap mast"><a class="brand" href="#top">公司研究笔记</a><nav class="nav" aria-label="文章导航"><a href="#business">可达鸭视角</a><a href="#price">史诗级韭菜视角</a><a href="#next">下期看什么</a><a href="#sources">来源</a></nav></div></header>
 <main id="main" class="wrap">
   <div class="hero">
-    <div><div class="meta">603345.SH　/　02648.HK　 ·　2026 年 12 月 2 日</div><h1>安井食品</h1><p class="sub">增长的成色，与股东的买价</p><p class="lead">今年前三季度，多出来的主营收入约三分之二来自鱼丸、肉丸等速冻调制食品。生意改善已有迹可循，而买同一份盈利，A 股和 H 股给出了相差约三分之一的价格。</p></div>
+    <div><div class="meta">603345.SH　/　02648.HK　 ·　2026 年 12 月 2 日</div><h1>安井食品</h1><p class="sub">增长的成色，与股东的买价</p><p class="lead">安井五年间营收从 93 亿做到 162 亿元，每股盈利却在 2024 年见到阶段高点。沿着一颗鱼丸，追到经销商、冷库和新工厂，才能判断这份增长值多少钱。</p></div>
     <figure class="chart"><figcaption>买一元近四季盈利，要付多少钱？</figcaption><p class="chart-caption">12 月 2 日收盘价 ÷ 近四季归母盈利折合每股</p><div class="barlabel"><span>A 股</span><strong>19.1 倍</strong></div><div class="track"><i style="width:95.4%"></i></div><div class="barlabel"><span>H 股</span><strong>12.5 倍</strong></div><div class="track h"><i style="width:62.4%"></i></div><p class="small">A 股 89.13 元，H 股 68.15 港元，折合人民币 58.32 元。按享有分红的股份数估算每股盈利约 4.67 元。<a class="cite" href="#src-prices">行情与口径</a></p></figure>
   </div>
   <div class="stats" aria-label="2026年前三季度财务数据">
@@ -30,24 +31,69 @@
   <section id="business" class="section"><aside class="rail"><strong>可达鸭视角</strong><span class="by">从生意读财报</span></aside><div>
     <h2>谁在多买，钱收回来了吗？</h2>
     <p class="historical">2026 年 9 月初，可达鸭认可规模和渠道，把安井的护城河评为中等。他设想人均速冻消费和龙头份额都能提高，长期盈利空间可能达到当时的六倍。这是两个假设叠加出的上限，他当时表示自己没有买入。<a class="cite" href="https://www.bilibili.com/video/BV18Bte6pEdU/?t=629">消费量与份额</a><a class="cite" href="https://www.bilibili.com/video/BV18Bte6pEdU/?t=1711">竞争优势</a><a class="cite" href="https://www.bilibili.com/video/BV1Rutv6cEHX/?t=1042">当时的持仓说明</a></p>
-    <h3>增长主力是原有产品，经销商仍是最大的付款渠道</h3>
+    <p class="historical">他在同一期还翻了费用率、资产周转、账上现金和历次融资。下面按这条思路读五个完整年度，再用 2026 年的披露检验。<a class="cite" href="https://www.bilibili.com/video/BV18Bte6pEdU/?t=1798">原视频 29:58 起读三张表</a></p>
+    <nav class="chapter-links" aria-label="可达鸭研究章节"><a href="#history">五年账本</a><a href="#unit">量价与同行</a><a href="#dealers">经销商</a><a href="#cash">现金去向</a><a href="#capital">扩产与收购</a><a href="#ceiling">六倍假设</a></nav>
+    <h3 id="history">先看五年：公司卖得更多，每一股也赚得更多吗？</h3>
+    <div class="scroll"><table class="history-table" aria-label="2021至2025年财务趋势"><thead><tr><th>完整年度</th><th>营业收入</th><th>归母利润</th><th>扣非归母利润</th><th>经营现金净额</th><th>每股收益</th><th>净资产收益率</th></tr></thead><tbody>
+      <tr><td>2021</td><td>92.72</td><td>6.82</td><td>5.60</td><td>5.38</td><td>2.84</td><td>14.66%</td></tr>
+      <tr><td>2022</td><td>121.83</td><td>11.01</td><td>9.98</td><td>14.07</td><td>3.89</td><td>10.72%</td></tr>
+      <tr><td>2023</td><td>140.45</td><td>14.78</td><td>13.66</td><td>19.56</td><td>5.04</td><td>12.10%</td></tr>
+      <tr><td>2024</td><td>151.27</td><td>14.85</td><td>13.60</td><td>21.04</td><td>5.08</td><td>11.48%</td></tr>
+      <tr><td>2025</td><td>161.93</td><td>13.59</td><td>12.44</td><td>23.17</td><td>4.40</td><td>9.61%</td></tr>
+    </tbody></table></div>
+    <p class="small">金额为亿元，每股收益为元。扣非归母利润扣除了非经常性损益。净资产收益率采用公司披露的加权平均口径。历史比较数采用后续年报调整数。<a class="cite" href="#src-2023">2023 年报</a><a class="cite" href="#src-2024">2024 年报</a><a class="cite" href="#src-year">2025 年报</a></p>
+    <p>2021 至 2023 年，收入和每股收益一起走高。到 2023 至 2025 年，收入又多了 21.47 亿元，归母利润却少了 1.19 亿元，每股收益从 5.04 元回落到 4.40 元。2022 年增发 A 股、2025 年发行 H 股，都增加了分享盈利的股数。2026 年前三季归母利润回升 20.27%，每股收益只升 9.21%，同期加权净资产收益率仍为 7.23%。股东要追的是每股回报何时重新增长。<a class="cite" href="#src-2024">历次股本变动</a><a class="cite" href="#src-q3">同口径前三季</a></p>
+    <h3 id="unit">把收入拆成销量和每吨售价，哪一类产品真正贡献毛利？</h3>
+    <div class="scroll"><table class="compare-table" aria-label="2025年三大品类量价和毛利"><thead><tr><th>2025 年产品</th><th>销量同比</th><th>平均每吨收入同比</th><th>毛利额</th><th>毛利率同比</th></tr></thead><tbody>
+      <tr><td>鱼丸、肉丸等调制食品</td><td>+5.93%</td><td>约 +1.8%</td><td>23.96 亿</td><td>−0.94 个百分点</td></tr>
+      <tr><td>小龙虾、虾滑等菜肴</td><td>+7.19%</td><td>约 +3.4%</td><td>4.57 亿</td><td>−2.27 个百分点</td></tr>
+      <tr><td>手抓饼等面米制品</td><td>+1.57%</td><td>约 −4.1%</td><td>5.49 亿</td><td>−1.47 个百分点</td></tr>
+    </tbody></table></div>
+    <p class="small">平均每吨收入变化用（1＋收入增速）÷（1＋销量增速）−1 估算，含产品组合变化。销量含外购产品。毛利额＝该品类收入减成本。<a class="cite" href="https://static.cninfo.com.cn/finalpage/2026-03-31/1225065155.PDF#page=20">年报产品成本与销量表</a></p>
+    <p>调制食品占主营收入约 52%，贡献约 69% 的主营毛利。菜肴收入是面米的两倍，留下的毛利反而更少。翻采购附注能看到压力从哪里来：2025 年鲜虾平均采购价涨 43.75%，菜肴年末库存量增 54.84%，公司解释主要是小龙虾库存增加。即使菜肴多卖、每吨收入上升，原料涨得更快或库存需要折价，股东仍可能少赚。<a class="cite" href="https://static.cninfo.com.cn/finalpage/2026-03-31/1225065155.PDF#page=32">采购价</a><a class="cite" href="https://static.cninfo.com.cn/finalpage/2026-03-31/1225065155.PDF#page=21">库存量</a></p>
+    <p><strong>安井面米下滑，是自己丢了客户，还是同行也难卖？</strong> 同在面米货架上，三全 2025 年汤圆、水饺、粽子收入降 1.97%，创新面米降 6.09%。安井面米收入降 2.61%，单凭它一家下滑，难以断定它在丢份额。看餐饮供应链，千味央厨前五大客户占销售额 34.40%，安井为 7.04%。2025 年两者加权净资产收益率分别为 3.39% 和 9.61%。安井面对的单一买家压力较分散，但产品结构也不同，这个差距还不能全归功于品牌。<a class="cite" href="#src-san">三全分产品</a><a class="cite" href="#src-qwyear">千味央厨年报</a><a class="cite" href="#src-year">安井年报</a></p>
+    <h3 id="dealers">经销商多开了，老经销商也卖得更多吗？</h3>
     <p>餐饮门店和家庭吃掉冻品，安井主要向经销商确认销售。前三季度经销收入 104.48 亿元，同比增长 16.05%，贡献全部主营收入增量的约 69%。新零售及电商增速更快，达 46.13%，贡献增量约 19%。要判断增长质量，既要看安井给经销商发了多少货，也要看老客户是否补第二单。<a class="cite" href="#src-segments">经营数据公告</a></p>
     <div class="scroll"><table aria-label="按产品拆解主营收入增量"><thead><tr><th scope="col">产品</th><th scope="col">前三季收入</th><th scope="col">同比增量</th><th scope="col">同比</th></tr></thead><tbody>
       <tr><td>速冻调制食品</td><td>70.24 亿</td><td class="positive">+13.58 亿</td><td>+24.0%</td></tr><tr><td>速冻菜肴</td><td>42.29 亿</td><td>+5.85 亿</td><td>+16.1%</td></tr><tr><td>速冻面米</td><td>16.68 亿</td><td class="negative">−0.58 亿</td><td>−3.3%</td></tr><tr><td>烘焙食品</td><td>1.46 亿</td><td>+1.14 亿</td><td>+355.3%</td></tr><tr><td>其他</td><td>3.80 亿</td><td>+0.88 亿</td><td>+30.3%</td></tr>
     </tbody></table></div>
     <p class="small">产品和渠道是同一批收入的两种拆法。主营收入合计 134.46 亿元，较上年同期多 20.88 亿元。烘焙受鼎味泰自 2025 年 7 月纳入合并范围影响。单位四舍五入。<a class="cite" href="#src-segments">产品与渠道原表</a></p>
+    <p>2025 年经销商从 2,017 家增至 2,290 家，净增 273 家。年报把进出两批单列了：691 家新商贡献 5.70 亿元，退出的 418 家从上年的 7.07 亿元降至 0.17 亿元。两批合计拉低经销收入约 1.19 亿元，而经销渠道全年实际增加 5.44 亿元。按同一渠道总额扣掉这两批，余下经销商合计增加约 <strong>6.63 亿元</strong>。这支持老经销网络确实多拿了货，也说明只看净增家数会漏掉流失。并购、区域调整和经销商分期加入都会影响单家表现。<a class="cite" href="https://static.cninfo.com.cn/finalpage/2026-03-31/1225065155.PDF#page=31">经销商进出明细</a><a class="cite" href="#src-2024">上年渠道收入</a></p>
+    <p>到 2026 年 9 月末，经销商为 2,371 家。年报说明，经销业务在经销商验收后确认收入，少量商超采用寄售，收到代销清单才确认收入。对前者，即使钱已收、应收款也没增加，货仍可能在经销商冷库。下一项有区分力的证据是老商在旺季后的补货速度，以及门店每周实际卖出多少。<a class="cite" href="#src-segments">三季度经销商表</a><a class="cite" href="#src-year">收入确认政策</a></p>
     <h3>先检验“压货”能解释多少</h3>
     <p>对照两个 9 月末，安井的应收账款从 8.16 亿降到 7.36 亿元，厂家存货从 35.06 亿升到 36.43 亿元，增幅约 3.9%。前三季销售收现从 128.70 亿升到 152.71 亿元，涨幅与收入相近。与此同时，合同负债从 5.60 亿升至 8.20 亿元，客户预付也贡献了现金。现有数据不支持“收入主要靠放宽赊账做大”的解释；经销商已付款仍可能在囤货，渠道库存和终端销量要另找证据。<a class="cite" href="#src-q3">本期三季报</a><a class="cite" href="#src-old">上年同期</a></p>
-    <h3>规模有没有变成多赚的钱？</h3>
+    <h3 id="cash">现金流比利润多出来的钱，是哪里来的？</h3>
+    <p>把 2023 至 2025 三年加总，集团经营现金净额 63.76 亿元，同口径集团净利润 43.84 亿元，约为 1.45 倍。看 2025 年的现金流补充表，可以把 13.70 亿元净利润走到 23.17 亿元经营现金净额：加回固定资产等折旧 5.13 亿元、资产减值 2.14 亿元，经营性应付增加释放 4.23 亿元，存货增加占用 2.81 亿元，另有应收、摊销、税等调整。折旧和减值当期不付现金，供应商账期释放的钱以后还要结。<a class="cite" href="https://static.cninfo.com.cn/finalpage/2026-03-31/1225065155.PDF#page=205">现金流补充表</a><a class="cite" href="#src-2024">上年合并报表</a></p>
+    <p><strong>把“现金流增长 63%”按半年和单季拆开。</strong> 2026 上半年经营现金净额从上年同期 −1.63 亿变为 +4.85 亿元，改善 6.48 亿元，其中仅存货比上年同期少占款，就解释了约 3.63 亿元。用前三季减去上半年，第三季度单季是 12.61 亿对 12.33 亿元，只多约 0.28 亿元。眼前的回款改善有价值，但把前三季 63% 的增速用于下一年，会把备货节奏也算成增长。<a class="cite" href="#src-half">半年报现金流补充表</a><a class="cite" href="#src-q3">三季报现金流量表</a></p>
+    <h3>销售费用省下来了，毛利守住了吗？</h3>
     <p>2025 年调制食品毛利率 28.35%，菜肴为 9.49%。按当年结构，每多卖一元，两者留下的毛利差近两角。2026 年前三季度集团毛利率由 20.34% 升至 20.51%，销售费用占收入由 5.90% 降至 5.32%，符合渠道摊薄费用的解释。同期千味央厨收入增 16.07%，归母利润却降 5.55%。两家渠道结构不同，这个参照说明同行也在增长，安井的利润改善更值得单独追踪。<a class="cite" href="#src-year">安井年报</a><a class="cite" href="#src-q3">三季报</a><a class="cite" href="#src-peer">千味央厨季报</a></p>
-    <p class="note"><strong>我的判断</strong>　主业增量和现金回收已有证据，扩产回报仍待验证。2025 年设计产能由 113.71 万吨增至 129.07 万吨，利用率从约 97.2% 降至 90.37%。如果“六倍”要在十年内兑现，盈利须年均增约 19.6%；拉长到十五年也要约 12.7%。接下来要见到老渠道持续补货、新工厂利用率回升，并且利润增长能落到每股。前三季归母利润增 20.27%，基本每股收益仅增 9.21%，上年 H 股发行改变了加权股数。<a class="cite" href="#src-year">产能与股本</a><a class="cite" href="#src-q3">每股收益</a></p>
+    <h3 id="capital">净资产收益率为什么降？先拆利润，再查钱投去哪了</h3>
+    <div class="scroll"><table aria-label="安井集团资本回报拆解"><thead><tr><th>按合并报表拆解</th><th>2024</th><th>2025</th></tr></thead><tbody>
+      <tr><td>每卖 100 元赚多少净利</td><td>10.01 元</td><td>8.46 元</td></tr>
+      <tr><td>每 1 元资产带来的年收入</td><td>0.87 元</td><td>0.85 元</td></tr>
+      <tr><td>平均总资产 ÷ 平均净资产</td><td>1.32 倍</td><td>1.31 倍</td></tr>
+      <tr><td>三项相乘的集团净资产回报</td><td>11.57%</td><td>9.39%</td></tr>
+    </tbody></table></div>
+    <p class="small">用合并净利润和包含少数股东的合并权益，资产与权益取年初、年末平均。上方五年表用公司披露的普通股股东加权回报，因此两个结果略有差异。<a class="cite" href="#src-2024">2024 合并报表</a><a class="cite" href="#src-year">2025 合并报表</a></p>
+    <p>三项里变化最大的是净利率。2025 年收入增长 7.05%，营业成本增 9.41%，毛利额由 35.24 亿降至 34.98 亿元。销售和管理费用合计少花约 1.09 亿元，但资产减值损失又从 0.52 亿增至 2.14 亿元。账上现金较多会拉低资产周转率，单把现金扣掉却解释不了毛利和减值。<a class="cite" href="https://static.cninfo.com.cn/finalpage/2026-03-31/1225065155.PDF#page=103">合并利润表</a><a class="cite" href="https://www.bilibili.com/video/BV18Bte6pEdU/?t=1900">原视频讨论现金与回报</a></p>
+    <p><strong>新工厂。</strong> 2025 年设计产能多了 15.36 万吨，实际产量只多 6.15 万吨，全年利用率从约 97.2% 降到 90.37%。2026 半年报里，广东和山东两个募集资金项目累计分别投入 5.72 亿和 6.43 亿元，当期披露效益分别为 0.34 亿和 0.62 亿元。两座工厂已产生收益，进度却不同。项目效益是半年的口径，上市公司还有营运资金、税和其他项目投入，把这个数直接翻倍当长期回报会高估确定性。<a class="cite" href="https://static.cninfo.com.cn/finalpage/2026-03-31/1225065155.PDF#page=21">实际产量</a><a class="cite" href="https://static.cninfo.com.cn/finalpage/2026-08-25/1225500191.PDF#page=39">逐厂投入与效益</a></p>
+    <p><strong>买公司。</strong> 安井用 4.445 亿元买鼎味泰 70% 股权，确认商誉约 1.98 亿元。商誉是收购价超过可辨认净资产相应份额的部分，要靠未来盈利支撑。2025 年购买日至年末，鼎味泰纳入合并的收入 3.31 亿、净利润 0.38 亿，其中还有少数股东的份额。按收购合同另行考核，2026 上半年鼎味泰已完成全年承诺基准的 74.10%。另一笔收购则给了反例：新柳伍 2025 年计提商誉减值 1.49 亿，2026 上半年再减 0.57 亿，同期该子公司亏损 0.36 亿。收购可以迅速增加集团销量，买价能否收回，要逐笔验算。<a class="cite" href="https://static.cninfo.com.cn/finalpage/2026-03-31/1225065155.PDF#page=211">收购对价与并表利润</a><a class="cite" href="https://static.cninfo.com.cn/finalpage/2026-08-25/1225500191.PDF#page=134">新柳伍减值</a><a class="cite" href="https://static.cninfo.com.cn/finalpage/2026-08-25/1225500191.PDF#page=135">鼎味泰业绩承诺</a></p>
+    <p><strong>谁决定钱怎么花？</strong> 2026 年 9 月末第一大股东国力民生持股 22.00%，刘鸣鸣持股 3.69%，张清苗持股 1.54%。持股使经营层分享部分每股盈亏。检验管理层配置资金的结果，更直接的办法是每年回看上述新厂投入、收购承诺和减值，同时看 H 股融资扩大的股本能否带来相称的每股收益。<a class="cite" href="#src-q3">前三季股东表</a><a class="cite" href="https://www.bilibili.com/video/BV18Bte6pEdU/?t=2172">原视频查股权</a></p>
+    <h3 id="ceiling">可达鸭说的“六倍”，需要哪两个判断同时成立？</h3>
+    <p>他在 9 月 3 日的视频里用的是乘法：假设国内人均速冻消费从约 10 公斤升到 30 公斤，再假设安井的市场份额翻倍，销量空间就是 3 × 2。年报引用的行业资料给出中国约 10.0 公斤、日本 25.3 公斤。它还给出 2024 年中国速冻食品行业约 2,212 亿元、前五家公司合计占 15%。前五家合计份额不能当作安井自己的份额。国内家庭做饭、便利店鲜食和餐饮连锁化的变化，都会影响能否接近海外消费量。<a class="cite" href="https://www.bilibili.com/video/BV18Bte6pEdU/?t=573">原视频拆天花板</a><a class="cite" href="https://static.cninfo.com.cn/finalpage/2026-03-31/1225065155.PDF#page=16">行业口径与数据</a></p>
+    <div class="scroll"><table aria-label="消费量与市场份额的情景测算"><thead><tr><th>长期假设</th><th>人均消费</th><th>安井份额相对今天</th><th>推算销量</th></tr></thead><tbody>
+      <tr><td>行业温和扩张</td><td>15 公斤</td><td>1.2 倍</td><td>1.8 倍</td></tr><tr><td>两项均有进展</td><td>20 公斤</td><td>1.5 倍</td><td>3.0 倍</td></tr><tr><td>视频中的上限</td><td>30 公斤</td><td>2.0 倍</td><td>6.0 倍</td></tr>
+    </tbody></table></div>
+    <p>头两行是本文用于比较的假设。表里暂时固定人口和业务范围。销量变成利润还隔着售价、原料、折旧和净利率。即便销量达到六倍，假设平均售价不变、净利率从 8.5% 降到 6.5%，利润也只约为原来的 <strong>4.6 倍</strong>。十年内做到利润六倍，需要年均增长 19.6%，十五年则需 12.7%。还要把新厂和收购所需的本金一并考虑。</p>
+    <p class="historical">基于对天花板的乐观假设，可达鸭当时用约 14 亿元利润讨论过 30 至 35 倍市盈率，按 30 倍口算约 420 亿元；这是他在 9 月讨论的条件估值。他后来说明自己没有买入。下文史诗级韭菜视角用 12 倍做低增长试算，两组倍数回答的是不同问题。<a class="cite" href="https://www.bilibili.com/video/BV18Bte6pEdU/?t=2099">原视频估值 34:59</a><a class="cite" href="https://www.bilibili.com/video/BV1Rutv6cEHX/?t=1028">持仓说明</a></p>
+    <p class="note"><strong>按可达鸭的方法，我的判断</strong>　调制食品贡献大部分毛利，老经销网络还在增长，这两点支持安井的规模优势。2025 年收入创新高，每股盈利和资本回报却一同下降，新柳伍到 2026 年仍在减值。眼下我愿意把安井看作核心品类有优势、值得持续追踪的公司。要把“六倍”写进估值，还需要终端持续多卖、新厂投入兑现，而且每股盈利能跟上。</p>
   </div></section>
 
   <section id="price" class="section"><aside class="rail warm"><strong>史诗级韭菜视角</strong><span class="by">从买价倒推回报</span></aside><div>
     <h2>如果不再高速增长，买价靠什么支撑？</h2>
     <p class="historical warmline">2025 年 10 月，他小仓买入 H 股，理由包括分红和小流通盘可能放大反弹。2026 年 2 月，他复盘发现所看区间 A 股约涨 31%、H 股约涨 33%，撤回了 H 股会明显更有弹性的判断。8 月中报后，他把约 60 港元视为当时可以接受的价格，并把二季度放缓归因于一季度发货偏多。这是他当时的假设。<a class="cite" href="https://www.bilibili.com/video/BV1Ei4Bz4EaY/?t=308">历史买入</a><a class="cite" href="https://www.bilibili.com/video/BV186F6z7E2W/?t=438">弹性复盘</a><a class="cite" href="https://www.bilibili.com/video/BV1XmhK6pE31/?t=229">发货判断</a><a class="cite" href="https://www.bilibili.com/video/BV1XmhK6pE31/?t=619">当时报价</a></p>
     <h3>生意产生的现金，和股东实际拿到的股息</h3>
-    <p>把全年经营现金减去购建固定资产、无形资产等的全部现金支出，2024 年余 12.03 亿、2025 年余 14.43 亿，至 2026 年 9 月的近四季余 20.67 亿元。这是集团现金结余的粗算，仍要考虑租赁、付息、少数股东和收款时点。用最近两个普通股息 1.44 元和 1.733 元计算，每股税前合计 3.173 元，按享有分红的股份计约 10.54 亿元。该规模在上述现金结余之内；新厂投入或回款反转都会挤压余量。<a class="cite" href="#src-year">年报现金流</a><a class="cite" href="#src-q3">季报现金流</a><a class="cite" href="#src-div">分红公告</a></p>
+    <p>把全年经营现金减去购建固定资产、无形资产等的全部现金支出，2024 年余 12.03 亿、2025 年余 14.43 亿，至 2026 年 9 月的近四季余 20.67 亿元。这是集团现金结余的粗算，仍要考虑租赁、付息、少数股东和收款时点。用最近两个普通股息 1.44 元和 1.733 元计算，每股税前合计 3.173 元，按享有分红的股份计约 10.54 亿元。再看一个实际花钱的年份：2025 年买子公司另付现金净额 4.08 亿元，14.43 亿扣完只余约 10.35 亿元，已接近最近两笔股息合计的规模。两笔股息覆盖不同报告期，这里比较的是金额大小。继续收购或扩产会改变分红余地。<a class="cite" href="#src-year">年报现金流</a><a class="cite" href="#src-q3">季报现金流</a><a class="cite" href="#src-div">分红公告</a></p>
     <p>9 月末账上货币资金与交易性金融资产合计约 81.99 亿元，短期借款约 4.95 亿元。冷链、旺季备货和在建工厂也要用钱，可分配的多余现金尚难精确拆出。下面按全部股价算倍数，未额外扣减这笔现金。回购专户的 116.09 万股拟用于员工持股或激励，测算里也没有把它加成股东的现金回报。<a class="cite" href="#src-q3">资产负债表</a><a class="cite" href="#src-shares">股本与回购用途</a></p>
     <div class="sim" id="scenario"><h3>自己换一个买价假设</h3><p class="small">选择你愿为零增长生意付的市盈率，再试一次股息下调。表内的利润增速指三年后要支撑今天价格所需的增速，尚未计入投资者要求的持有回报。</p>
       <div class="controls"><label for="multiple">零增长市盈率 <select id="multiple"><option value="10">10 倍</option><option value="12" selected>12 倍</option><option value="15">15 倍</option><option value="18">18 倍</option></select></label><label for="cut">每股股息 <select id="cut"><option value="0" selected>维持</option><option value="0.1">降 10%</option><option value="0.2">降 20%</option><option value="0.3">降 30%</option></select></label></div>
@@ -55,16 +101,23 @@
       <p class="small">近四季归母利润 15.52 亿元。所需利润按各类股票的人民币单价 × 3.3213 亿股 ÷ 所选倍数独立计算。负增速表示该假设允许盈利下降。股息变动只影响股息率。<a class="cite" href="#src-prices">估算口径</a></p>
     </div>
     <p class="note"><strong>我的判断</strong>　按 12 倍零增长估值，H 股价格要求的利润接近现有水平，A 股则需要年利润再增约 9.15 亿元。若净利率假设为 8.5%，后者约需 290 亿元年营收，近四季实际为 182.83 亿。若每股股息少两成，A、H 税前股息率分别降至 2.85%、4.35%。H 股有较厚的等待回报，但盈利下降、股息税和汇率都能吃掉一部分。两地折价即使长期存在，判断也应能成立。</p>
+    <p>如果投资者希望三年总回报折合年均 8%，门槛还会再高一层。假设三年后仍给 12 倍市盈率，每年领取每股税前 3.173 元、股息现金不再投资，且汇率和股数不变，三年后所需每股盈利约为 A 股 8.56 元、H 股 5.33 元。相对近四季约 4.67 元，每股盈利分别须年均增长约 22.4% 和 4.5%。这是固定条件下的例子。<a class="cite" href="#src-prices">股价与每股口径</a></p>
   </div></section>
 
   <section id="next" class="section"><aside class="rail"><strong>后续核对</strong><span class="by">下一份年报</span></aside><div><h2>哪些数字会让我改判？</h2><ul class="watch">
     <li><strong>终端与渠道。</strong> 看调制食品销量、经销商重复订货与终端动销。若发货继续双位数增长而终端卖得慢、应收和渠道库存同时堆高，就下调对主业增长质量的评价。若未披露终端数据，保留疑问。</li>
     <li><strong>新增产能。</strong> 对照利用率、吨售价、分产品毛利和折旧。若新厂利用率回升、调制食品毛利稳住，规模优势更可信；若收入靠薄利菜肴扩张而利润率和每股收益走弱，要降低愿付的增长溢价。</li>
+    <li><strong>两笔并购。</strong> 看鼎味泰全年规范净利润与合同承诺，再看实际收到多少现金。对新柳伍，先核对全年亏损和剩余商誉，再决定给菜肴业务多少利润率。</li>
     <li><strong>普通股息。</strong> 用全年现金流扣实际资本开支，再核对母公司可用现金及普通派息。若连续靠动用积蓄维持分红，改用较低的每股股息重算买价。</li>
   </ul></div></section>
   <section id="sources" class="section"><aside class="rail"><strong>资料与口径</strong></aside><div><h2>原始资料</h2><ol class="sources">
     <li id="src-q3"><a href="https://static.cninfo.com.cn/finalpage/2026-10-29/1225634869.PDF">安井食品 2026 年第三季度报告</a></li>
     <li id="src-segments"><a href="https://static.cninfo.com.cn/finalpage/2026-10-29/1225634825.PDF">安井食品前三季度经营数据公告</a></li>
+    <li id="src-2023"><a href="https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=10110656">安井食品 2023 年年度报告</a> · 含 2021—2023 年数据</li>
+    <li id="src-2024"><a href="https://static.cninfo.com.cn/finalpage/2025-04-29/1223385636.PDF">安井食品 2024 年年度报告</a> · 含调整后的历史比较数</li>
+    <li id="src-half"><a href="https://static.cninfo.com.cn/finalpage/2026-08-25/1225500191.PDF">安井食品 2026 年半年度报告</a> · 募投项目、商誉、现金流补充资料</li>
+    <li id="src-qwyear"><a href="https://static.cninfo.com.cn/finalpage/2026-04-25/1225178817.PDF">千味央厨 2025 年年度报告</a> · 年度回报与客户集中度</li>
+    <li id="src-san"><a href="https://static.cninfo.com.cn/finalpage/2026-04-27/1225184292.PDF#page=26">三全食品 2025 年年度报告</a> · 第 26 页分产品</li>
     <li id="src-year"><a href="https://static.cninfo.com.cn/finalpage/2026-03-31/1225065155.PDF">安井食品 2025 年年度报告</a></li>
     <li id="src-old"><a href="https://static.cninfo.com.cn/finalpage/2025-10-29/1224752056.PDF">安井食品 2025 年第三季度报告</a></li>
     <li id="src-div">权益分派实施公告 · <a href="https://static.cninfo.com.cn/finalpage/2026-06-16/1225371096.PDF">2025 年末期</a> / <a href="https://static.cninfo.com.cn/finalpage/2026-09-16/1225565438.PDF">2026 年中期</a></li>
